@@ -1,0 +1,42 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.vogel.lemmings'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.vogel.lemmings"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+// Copies the HTML5 game (plus any synced photos under assets/levels)
+// into app/src/main/assets so it is packaged inside the APK.
+tasks.register('syncGameAssets', Copy) {
+    from "${rootDir}/../index.html"
+    from "${rootDir}/../css"
+    from "${rootDir}/../js"
+    from("${rootDir}/../assets") { include "levels/**" }
+    into "${projectDir}/src/main/assets"
+}
+
+tasks.named('preBuild') {
+    dependsOn 'syncGameAssets'
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.13.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+}

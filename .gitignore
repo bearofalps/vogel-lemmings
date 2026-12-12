@@ -1,0 +1,9 @@
+android/app/src/main/assets/index.html
+android/app/src/main/assets/css/
+android/app/src/main/assets/js/
+android/app/src/main/assets/levels/
+android/.gradle/
+android/build/
+android/app/build/
+node_modules/
+.DS_Store

@@ -1,35 +1,20 @@
 html, body {
   margin: 0;
   padding: 0;
-  background: #000;
+  background: #05060e;
   height: 100%;
   overflow: hidden;
   touch-action: none;
+  overscroll-behavior: none;
   -webkit-user-select: none;
   user-select: none;
-}
-#wrap {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
+  -webkit-tap-highlight-color: transparent;
 }
 #game {
-  image-rendering: pixelated;
-  image-rendering: crisp-edges;
-  background: #000;
-  max-width: 100vw;
-  max-height: 92vh;
-  aspect-ratio: 320 / 232;
-  width: min(100vw, calc(92vh * 320 / 232));
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
   touch-action: none;
-}
-#hint {
-  color: #4a5164;
-  font: 11px monospace;
-  margin: 0;
-  text-align: center;
-  padding: 0 8px;
+  cursor: pointer;
 }

@@ -1,6 +1,9 @@
-# Level background photos
+# Level backgrounds
 
-The game uses photos from the Google Drive folder
+Checked into this folder (`assets/levels/`): four original Vogel bikepark
+artworks — `art_skoki_sketch.jpg`, `art_ramp_peaks.jpg`, `art_biker_hill.jpg`,
+`art_lake_panorama.jpg` (menu + levels 1, 3, 5). The remaining levels use
+photos from the Google Drive folder
 [VogelWithBearHug](https://drive.google.com/drive/folders/1MKiWDVcQtkiG--s9WQUmBBYIzeWtc12i)
 as level screens, replacing the original Lemmings levels.
 

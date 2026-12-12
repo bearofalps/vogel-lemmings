@@ -9,12 +9,17 @@ instead of the original game screens.
 
 ## Run it
 
-- **Play online (GitHub Pages):** once Pages is enabled (see below), the game
-  is served at **https://bearofalps.github.io/vogel-lemmings/** — open that
-  URL on the Android phone.
-- **On an Android phone right now:** copy this folder to the phone and open
+- **Play online (GitHub Pages):** the game is live at
+  **https://bearofalps.github.io/vogel-lemmings/** — open that URL on the
+  Android phone. Add `?retro=1` to the URL for the original 1991
+  fixed-resolution pixel look.
+- **Modern remaster look (default):** fullscreen hi-DPI rendering, parallax
+  photo/artwork backgrounds, smoothed terrain with sunlit edges, particle
+  effects (explosions, saves, ambient fireflies), screen shake, glass HUD
+  with progress bar, title screen, level select, and procedural WebAudio
+  sound effects (no audio files needed; `M` or the speaker icon mutes).
+- **On an Android phone offline:** copy this folder to the phone and open
   `index.html` in Chrome/Firefox (works offline, touch controls included).
-  Or serve it: `python3 -m http.server` and open `http://<phone-ip>:8000`.
 - **As an APK:** open the `android/` folder in Android Studio and press Run
   (it wraps the game in a fullscreen WebView, landscape, immersive mode).
 - **On desktop:** open `index.html` in any browser.
@@ -59,8 +64,11 @@ css/style.css         fullscreen pixelated canvas styling
 js/engine.js          pure game logic (no DOM) — shared by browser and tests
 js/levels.js          8 level definitions + Drive photo mapping
 js/sprites.js         pixel-art lemming sprites (green hair, blue robe)
-js/game.js            canvas renderer, HUD, input, main loop
-assets/levels/        level background photos (see assets/ASSETS.md)
+js/game.js            modern renderer: menus, HUD, parallax, camera, input
+js/fx.js              particles, screen shake, flash
+js/audio.js           procedural WebAudio sound effects
+assets/levels/        level backgrounds: your Vogel artwork (checked in) +
+                      Drive photos (see assets/ASSETS.md)
 tools/fetch_assets.sh downloads the photos from the public Drive folder
 tools/test_engine.js  headless logic tests: node tools/test_engine.js
 android/              Android Studio project (WebView shell) for the APK

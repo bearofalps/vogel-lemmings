@@ -15,13 +15,16 @@
 
   // Chosen from the Drive folder on judgement: downhill runs, bikepark lines,
   // jump sessions and a wide autumn panorama for the menu.
+  // Local artwork (checked into assets/levels/) is used for the menu and
+  // alternating levels; the remaining levels use Drive photos fetched by
+  // tools/fetch_assets.sh.
   var PHOTOS = {
-    menu:   { file: 'vogel_jesen_2014_20.jpg',        id: '1aPwNxQmcQTxLrFoHhiBsS2S_-V99VI_E' },
-    level1: { file: 'downhill_vogel_03.jpg',          id: '1lCYd44YjtfwbqOC4a-LtnbmDtvPh9nYH' },
-    level2: { file: 'bpv_avg2014_01.jpg',             id: '1DBJm86YWv1t9fFfzMAcaxnneetS2t-fq' },
-    level3: { file: 'vogel_skoki_08.jpg',             id: '1Lw4VOXfUbAGqDkMIXJ9Hx-PiL0Bidf66' },
-    level4: { file: 'downhill_vogel_18.jpg',          id: '1msVICxtEQhKUnabEnNT8172-6cZJBuJ1' },
-    level5: { file: 'bpv_avg2014_02.jpg',             id: '1tkxGUMCLAEvg6TQ-A6GKxs5XlnrrI2Z' },
+    menu:   { file: 'art_lake_panorama.jpg' },
+    level1: { file: 'art_skoki_sketch.jpg' },
+    level2: { file: 'downhill_vogel_03.jpg',          id: '1lCYd44YjtfwbqOC4a-LtnbmDtvPh9nYH' },
+    level3: { file: 'art_ramp_peaks.jpg' },
+    level4: { file: 'bpv_avg2014_01.jpg',             id: '1DBJm86YWv1t9fFfzMAcaxnneetS2t-fq' },
+    level5: { file: 'art_biker_hill.jpg' },
     level6: { file: 'bikepark_vogel_avg_2014_38.jpg', id: '1PLlhLnhgnqDFeOrny_sXda9WLyOhYjCe' },
     level7: { file: 'bpv_avg2014_03.jpg',             id: '1uKEJLodYZxXh21i1JJUJJmIXTnp3EfPS' },
     level8: { file: 'Test_vogel_47.jpg',              id: '1Cs2sCPFgTdeP4sSeHBM-DpxJIX7LZ1DJO' }

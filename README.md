@@ -9,12 +9,23 @@ instead of the original game screens.
 
 ## Run it
 
+- **Play online (GitHub Pages):** once Pages is enabled (see below), the game
+  is served at **https://bearofalps.github.io/vogel-lemmings/** — open that
+  URL on the Android phone.
 - **On an Android phone right now:** copy this folder to the phone and open
   `index.html` in Chrome/Firefox (works offline, touch controls included).
   Or serve it: `python3 -m http.server` and open `http://<phone-ip>:8000`.
 - **As an APK:** open the `android/` folder in Android Studio and press Run
   (it wraps the game in a fullscreen WebView, landscape, immersive mode).
 - **On desktop:** open `index.html` in any browser.
+
+### Enabling the Pages URL
+
+`.github/workflows/pages.yml` already deploys the repo root on every push to
+`main`. One manual step is required once: in the repo on GitHub go to
+**Settings → Pages → Build and deployment → Source** and choose
+**GitHub Actions**. After the first workflow run finishes, the game is live
+at the URL above.
 
 ## Use your bike park photos as level screens
 

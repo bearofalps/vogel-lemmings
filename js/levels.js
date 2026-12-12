@@ -15,19 +15,19 @@
 
   // Chosen from the Drive folder on judgement: downhill runs, bikepark lines,
   // jump sessions and a wide autumn panorama for the menu.
-  // Local artwork (checked into assets/levels/) is used for the menu and
-  // alternating levels; the remaining levels use Drive photos fetched by
-  // tools/fetch_assets.sh.
+  // All level screens are local files checked into assets/levels/:
+  // Vogel bikepark photos + original artworks. Drive photo IDs are kept
+  // as alternates in assets/ASSETS.md (tools/fetch_assets.sh).
   var PHOTOS = {
-    menu:   { file: 'art_lake_panorama.jpg' },
-    level1: { file: 'art_skoki_sketch.jpg' },
-    level2: { file: 'downhill_vogel_03.jpg',          id: '1lCYd44YjtfwbqOC4a-LtnbmDtvPh9nYH' },
-    level3: { file: 'art_ramp_peaks.jpg' },
-    level4: { file: 'bpv_avg2014_01.jpg',             id: '1DBJm86YWv1t9fFfzMAcaxnneetS2t-fq' },
-    level5: { file: 'art_biker_hill.jpg' },
-    level6: { file: 'bikepark_vogel_avg_2014_38.jpg', id: '1PLlhLnhgnqDFeOrny_sXda9WLyOhYjCe' },
-    level7: { file: 'bpv_avg2014_03.jpg',             id: '1uKEJLodYZxXh21i1JJUJJmIXTnp3EfPS' },
-    level8: { file: 'Test_vogel_47.jpg',              id: '1Cs2sCPFgTdeP4sSeHBM-DpxJIX7LZ1DJO' }
+    menu:   { file: 'photo_lake_valley.jpg' },
+    level1: { file: 'photo_ramp_action.jpg' },
+    level2: { file: 'photo_hilltop_dusk.jpg' },
+    level3: { file: 'photo_peaks_platform.jpg' },
+    level4: { file: 'photo_clouds_platform.jpg' },
+    level5: { file: 'photo_night_lodge.jpg' },
+    level6: { file: 'photo_autumn_puddle.jpg' },
+    level7: { file: 'photo_night_deck.jpg' },
+    level8: { file: 'art_ramp_peaks.jpg' }
   };
 
   function ground(y) { return { x: 0, y: y, w: 960, h: 200 - y }; }
